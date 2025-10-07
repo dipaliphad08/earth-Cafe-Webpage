@@ -33,12 +33,4 @@ A modern, vintage-inspired cafe website built with **Bootstrap 5**. The design f
 ![Food Grid](<img width="1920" height="1080" alt="food-grid" src="https://github.com/user-attachments/assets/8b5f2005-efae-4409-9f17-48a8020d158e" />
 )  
 
-*(Replace screenshots with your actual images.)*
 
----
-
-## 🚀 How to Run
-
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/yourusername/earth-cafe.git
